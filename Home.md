@@ -9,6 +9,7 @@ Là tiện ích chạy trên trình duyệt Chrome và Cococ (hên xui :)))<br>
 4. Chọn tuỳ chọn Load unpacked trong tình quản lý Extension (góc trái bên trên) -> chọn đến thư mục vừa giải nén -> Nhấn OK,
 5. Vào trang trường -> Click vào biểu tượng Extension trên góc màng hình -> nhập thông tin đăng nhập lần đầu ( đợi một tí trang sẽ tự reload lại) -> từ lần tiếp theo thông tin sẽ lưu lại.
 
+** Lưu ý: do không có xiền liên market nên nếu xài ở Chrome thường sẽ bị nhắc nhở mỗi khi khởi động, cách khắc phục mãi mãi là sử dụng Chrome Dev. Cái này cũng khá là ngon :3
 [Liên kết tải bộ source để cài đặt vào Chrome](https://drive.google.com/open?id=1KFLb1J7ouKjv9ATIBZFb1lI14ikkR-14)<br>
 
 ****Nhựt Tường
