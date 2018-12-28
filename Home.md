@@ -1,4 +1,4 @@
-<img src="https://upload.wikimedia.org/wikipedia/vi/f/f7/HCMUTRANS.png" alt="Đại học Giao thông Vận tải Thành phố Hồ Chí Minh" width="20%" height="25%" style="margin:auto"><br>
+<img src="https://upload.wikimedia.org/wikipedia/vi/f/f7/HCMUTRANS.png" alt="Đại học Giao thông Vận tải Thành phố Hồ Chí Minh" width="200" height="250" style="margin:auto"><br>
 ### Đây là tiện ích tự động đăng nhập trang tin nội bộ trường Đại học Giao thông Vận tải Thành phố Hồ Chí Minh<br>
 Là tiện ích chạy trên trình duyệt Chrome và Cococ (hên xui :)))<br>
 
