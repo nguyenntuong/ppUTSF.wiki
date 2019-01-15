@@ -3,9 +3,9 @@
 Là tiện ích chạy trên trình duyệt Chrome và Cococ (hên xui :)))<br>
 
 ## Hướng dẫn cài đặt
-1. Vào phần Quản lý Extension (Menu -> More tools -> Extensions)
-2. Kích hoạt Develop mode (ở góc trên bên phải màn hình)
-3. Giải nén file mới tải về lúc nãy, để nơi nào đó an toàn, dễ kím (chọn Extract to .. nhé)
+1. Vào phần Quản lý Extension (**Menu** -> **More tools** -> **Extensions**)
+2. Kích hoạt **Develop mode** (ở góc trên bên phải màn hình)
+3. Giải nén file mới tải về lúc nãy, để nơi nào đó an toàn, dễ kím (chọn **Extract to** .. nhé)
 4. Chọn tuỳ chọn **Load unpacked** trong trình quản lý Extension (góc trái bên trên) -> chọn đến thư mục vừa giải nén -> Nhấn OK,
 5. Vào trang trường http://sv2.ut.edu.vn -> Click vào biểu tượng Extension trên góc màng hình -> nhập thông tin đăng nhập lần đầu ( đợi một tí trang sẽ tự reload lại) -> từ lần tiếp theo thông tin sẽ lưu lại.
 
